@@ -409,6 +409,150 @@ const rows = [
     [{ topic: "Complex Joins" }],
     "Easy",
   ),
+  createData(
+    53,
+    "Quarterly Revenue Unpivot",
+    "Software",
+    [{ topic: "Pivot Function" }, { topic: "Null Handling" }],
+    "Medium",
+  ),
+  createData(
+    54,
+    "Messy Ledger Amounts",
+    "Finance",
+    [{ topic: "Regular Expressions" }, { topic: "Null Handling" }],
+    "Medium",
+  ),
+  createData(
+    55,
+    "Support Ticket Dayparts",
+    "Information Technology",
+    [{ topic: "Datetime Operations" }, { topic: "Case When Statements" }],
+    "Medium",
+  ),
+  createData(
+    56,
+    "Login Streaks",
+    "Software",
+    [{ topic: "Windows Functions" }, { topic: "Datetime Operations" }],
+    "Hard",
+  ),
+  createData(
+    57,
+    "Customer Address History",
+    "Sales and Marketing",
+    [
+      { topic: "Complex Joins" },
+      { topic: "Union Statements" },
+      { topic: "Conditional Logic" },
+    ],
+    "Hard",
+  ),
+  createData(
+    58,
+    "Order Systems Reconciliation",
+    "E-Commerce",
+    [
+      { topic: "Complex Joins" },
+      { topic: "Conditional Logic" },
+      { topic: "Null Handling" },
+    ],
+    "Hard",
+  ),
+  createData(
+    59,
+    "Clickstream Sessionization",
+    "E-Commerce",
+    [
+      { topic: "Windows Functions" },
+      { topic: "Datetime Operations" },
+      { topic: "Aggregate Functions" },
+    ],
+    "Boss",
+  ),
+  createData(
+    60,
+    "Late Corrections Ledger",
+    "Finance",
+    [
+      { topic: "Windows Functions" },
+      { topic: "Complex Joins" },
+      { topic: "Datetime Operations" },
+    ],
+    "Boss",
+  ),
+  createData(
+    61,
+    "Top Salaries With Ties",
+    "Human Resources",
+    [{ topic: "Windows Functions" }, { topic: "Aggregate Functions" }],
+    "Medium",
+  ),
+  createData(
+    62,
+    "Order Status Pivot",
+    "E-Commerce",
+    [
+      { topic: "Aggregate Functions" },
+      { topic: "Case When Statements" },
+      { topic: "Pivot Function" },
+    ],
+    "Medium",
+  ),
+  createData(
+    63,
+    "Customers Without Orders",
+    "Retail",
+    [{ topic: "Complex Joins" }, { topic: "Null Handling" }],
+    "Medium",
+  ),
+  createData(
+    64,
+    "Running Totals and Moving Averages",
+    "Retail",
+    [{ topic: "Windows Functions" }, { topic: "Mathematical Functions" }],
+    "Hard",
+  ),
+  createData(
+    65,
+    "Org Chart Depth",
+    "Human Resources",
+    [{ topic: "Complex Joins" }, { topic: "Union Statements" }],
+    "Hard",
+  ),
+  createData(
+    66,
+    "Median Without Percentile Functions",
+    "Banking",
+    [
+      { topic: "Windows Functions" },
+      { topic: "Mathematical Functions" },
+      { topic: "Aggregate Functions" },
+    ],
+    "Hard",
+  ),
+  createData(
+    67,
+    "Checkout Funnel",
+    "E-Commerce",
+    [
+      { topic: "Aggregate Functions" },
+      { topic: "Complex Joins" },
+      { topic: "Datetime Operations" },
+    ],
+    "Boss",
+  ),
+  createData(
+    68,
+    "Bill of Materials Rollup",
+    "Manufacturing",
+    [
+      { topic: "Complex Joins" },
+      { topic: "Union Statements" },
+      { topic: "Aggregate Functions" },
+    ],
+    "Boss",
+  ),
 ];
 
 export function Questions() {
@@ -487,7 +631,9 @@ export function Questions() {
                                 ? "bg-blue-400"
                                 : row.difficulty === "Hard"
                                   ? "bg-red-400"
-                                  : ""
+                                  : row.difficulty === "Boss"
+                                    ? "bg-purple-400"
+                                    : ""
                           }`}
                         >
                           {row.difficulty}
